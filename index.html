@@ -1,0 +1,467 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ember & Salt — a modern wood-fired kitchen serving seasonal small plates, honest ingredients and good company." />
+  <title>Ember &amp; Salt — Modern Wood-Fired Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Ember and Salt home">
+        <span class="brand-mark" aria-hidden="true">E<span>&amp;</span>S</span>
+        <span class="brand-text">EMBER <span>&amp;</span> SALT</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#new-dishes">New Dishes</a>
+        <a href="#menu">Menu</a>
+        <a href="#hours">Hours</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#reservation" class="btn btn-dark nav-cta">Book a table</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Warm candlelit restaurant interior"></div>
+      <div class="hero-shade"></div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span class="eyebrow-line"></span> Wood-fired kitchen &middot; Est. 2016</p>
+          <h1 id="hero-title">Good food.<br /><em>Great company.</em></h1>
+          <p class="hero-sub">
+            Seasonal plates, an open fire and a room made for long dinners.
+            Welcome to the table.
+          </p>
+          <div class="hero-actions">
+            <a href="#reservation" class="btn btn-accent">Reserve your table <span aria-hidden="true">&rarr;</span></a>
+            <a href="#menu" class="btn btn-ghost">Explore the menu</a>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="hero-card">
+            <span class="hero-card-icon" aria-hidden="true">✦</span>
+            <p class="hero-card-kicker">Tonight&rsquo;s special</p>
+            <h2>Fire-roasted<br />heirloom carrots</h2>
+            <p>Whipped ricotta, pistachio dukkah, burnt honey.</p>
+            <div class="hero-card-foot">
+              <span>From the wood oven</span>
+              <strong>$16</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-strip">
+        <div class="container strip-inner">
+          <div class="strip-item"><span class="strip-icon" aria-hidden="true">◷</span><p><strong>Open daily</strong> 5pm &ndash; 11pm</p></div>
+          <div class="strip-item"><span class="strip-icon" aria-hidden="true">✦</span><p><strong>Local ingredients</strong> Sourced within 100 miles</p></div>
+          <div class="strip-item"><span class="strip-icon" aria-hidden="true">♨</span><p><strong>Live fire</strong> Every dish, made to order</p></div>
+          <div class="strip-item"><span class="strip-icon" aria-hidden="true">★</span><p><strong>4.9 rating</strong> From 1,200+ guests</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW DISHES -->
+    <section class="section section-cream" id="new-dishes" aria-labelledby="new-dishes-title">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Just landed</p>
+            <h2 id="new-dishes-title">New on the table</h2>
+          </div>
+          <p class="section-head-text">
+            Our chefs never sit still. Meet the newest additions to the menu —
+            bright, bold and only here for a little while.
+          </p>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card reveal">
+            <div class="dish-img-wrap">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Colourful seasonal salad bowl" loading="lazy" />
+              <span class="dish-badge">New</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row"><h3>Garden &amp; grain bowl</h3><span class="dish-price">$18</span></div>
+              <p>Herbed quinoa, market vegetables, lemon tahini and a handful of crunchy chickpeas.</p>
+              <span class="dish-tag">Plant-based</span>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Grilled meat on a wooden board" loading="lazy" />
+              <span class="dish-badge">New</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row"><h3>Smoked short rib</h3><span class="dish-price">$34</span></div>
+              <p>Slow-cooked over embers, with charred onion, bone marrow jus and crispy shallots.</p>
+              <span class="dish-tag">Chef&rsquo;s pick</span>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img-wrap">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85" alt="Fresh pasta with herbs and tomatoes" loading="lazy" />
+              <span class="dish-badge">New</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row"><h3>Burrata &amp; peach</h3><span class="dish-price">$19</span></div>
+              <p>Creamy burrata, grilled stone fruit, basil oil and sourdough crisps.</p>
+              <span class="dish-tag">Seasonal</span>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85" alt="Artisan desserts on a table" loading="lazy" />
+              <span class="dish-badge">New</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title-row"><h3>Olive oil cake</h3><span class="dish-price">$12</span></div>
+              <p>Warm citrus cake, cr&egrave;me fra&icirc;che, meringue shards and a spoon of honey.</p>
+              <span class="dish-tag">Sweet finish</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section section-dark" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head split-head light-head">
+          <div>
+            <p class="eyebrow light"><span class="eyebrow-line"></span> The menu</p>
+            <h2 id="menu-title">Something for every appetite</h2>
+          </div>
+          <p class="section-head-text">
+            Honest ingredients, thoughtful cooking and generous plates.
+            Our menu changes with the seasons — and with our moods.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-category="all">All</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="starters">Starters</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="mains">Mains</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="sides">Sides</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="desserts">Desserts</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-item" data-category="starters">
+            <div class="menu-item-copy"><h3>Whipped feta <span class="veg-dot" title="Vegetarian"></span></h3><p>Roasted peppers, hot honey, sesame, warm flatbread.</p></div><span class="menu-price">$14</span>
+          </article>
+          <article class="menu-item" data-category="starters">
+            <div class="menu-item-copy"><h3>Charred octopus</h3><p>Smoked paprika, fingerling potato, lemon aioli.</p></div><span class="menu-price">$21</span>
+          </article>
+          <article class="menu-item" data-category="starters">
+            <div class="menu-item-copy"><h3>Burnt sourdough <span class="veg-dot" title="Vegetarian"></span></h3><p>Cultured butter, sea salt, roasted garlic jam.</p></div><span class="menu-price">$9</span>
+          </article>
+          <article class="menu-item" data-category="starters">
+            <div class="menu-item-copy"><h3>Steak tartare</h3><p>Hand-cut beef, egg yolk, capers, rye crisps.</p></div><span class="menu-price">$22</span>
+          </article>
+
+          <article class="menu-item" data-category="mains">
+            <div class="menu-item-copy"><h3>Wood-fired ribeye</h3><p>40-day aged, bone marrow butter, watercress, fries.</p></div><span class="menu-price">$48</span>
+          </article>
+          <article class="menu-item" data-category="mains">
+            <div class="menu-item-copy"><h3>Heritage chicken</h3><p>Brined and roasted, pan jus, spring onion, lemon.</p></div><span class="menu-price">$29</span>
+          </article>
+          <article class="menu-item" data-category="mains">
+            <div class="menu-item-copy"><h3>Wild mushroom risotto <span class="veg-dot" title="Vegetarian"></span></h3><p>Arborio rice, forest mushrooms, parmesan, thyme.</p></div><span class="menu-price">$26</span>
+          </article>
+          <article class="menu-item" data-category="mains">
+            <div class="menu-item-copy"><h3>Miso black cod</h3><p>Broccolini, ginger broth, crispy rice, sesame.</p></div><span class="menu-price">$36</span>
+          </article>
+
+          <article class="menu-item" data-category="sides">
+            <div class="menu-item-copy"><h3>Truffle parmesan fries <span class="veg-dot" title="Vegetarian"></span></h3><p>Hand-cut, rosemary salt, truffle aioli.</p></div><span class="menu-price">$12</span>
+          </article>
+          <article class="menu-item" data-category="sides">
+            <div class="menu-item-copy"><h3>Charred greens <span class="veg-dot" title="Vegetarian"></span></h3><p>Broccoli rabe, chili, garlic, lemon.</p></div><span class="menu-price">$11</span>
+          </article>
+          <article class="menu-item" data-category="sides">
+            <div class="menu-item-copy"><h3>Crispy potatoes <span class="veg-dot" title="Vegetarian"></span></h3><p>Fingerlings, duck fat, smoked sea salt, herb ranch.</p></div><span class="menu-price">$10</span>
+          </article>
+
+          <article class="menu-item" data-category="desserts">
+            <div class="menu-item-copy"><h3>Sticky date pudding</h3><p>Toffee sauce, vanilla bean ice cream, candied walnut.</p></div><span class="menu-price">$13</span>
+          </article>
+          <article class="menu-item" data-category="desserts">
+            <div class="menu-item-copy"><h3>Lemon tart <span class="veg-dot" title="Vegetarian"></span></h3><p>Brown butter crust, torched meringue, raspberry.</p></div><span class="menu-price">$12</span>
+          </article>
+          <article class="menu-item" data-category="desserts">
+            <div class="menu-item-copy"><h3>Affogato</h3><p>Espresso, vanilla gelato, amaretti crumb.</p></div><span class="menu-price">$10</span>
+          </article>
+
+          <article class="menu-item" data-category="drinks">
+            <div class="menu-item-copy"><h3>Ember old fashioned</h3><p>Bourbon, smoked maple, bitters, orange peel.</p></div><span class="menu-price">$16</span>
+          </article>
+          <article class="menu-item" data-category="drinks">
+            <div class="menu-item-copy"><h3>Garden spritz <span class="veg-dot" title="Vegetarian"></span></h3><p>Aperitivo, cucumber, elderflower, soda.</p></div><span class="menu-price">$15</span>
+          </article>
+          <article class="menu-item" data-category="drinks">
+            <div class="menu-item-copy"><h3>House lemonade <span class="veg-dot" title="Vegetarian"></span></h3><p>Fresh lemon, mint, a touch of honey. Zero proof.</p></div><span class="menu-price">$7</span>
+          </article>
+        </div>
+
+        <p class="menu-note">Vegetarian options are marked <span class="veg-dot"></span>. Please tell us about any allergies — we&rsquo;re happy to help.</p>
+      </div>
+    </section>
+
+    <!-- OPENING HOURS -->
+    <section class="section section-warm" id="hours" aria-labelledby="hours-title">
+      <div class="container hours-layout">
+        <div class="hours-visual reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Warm modern restaurant dining room" loading="lazy" />
+          <div class="hours-visual-note"><span>✦</span><p>The bar stays open late on Fridays &amp; Saturdays.</p></div>
+        </div>
+
+        <div class="hours-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Come on in</p>
+          <h2 id="hours-title">When we&rsquo;re open</h2>
+          <p class="section-head-text">No reservations needed at the bar. Walk-ins are always welcome — we&rsquo;ll find you a seat.</p>
+
+          <div class="status-pill" id="statusPill"><span class="status-dot"></span><span id="statusText">Open today</span></div>
+
+          <ul class="hours-list" id="hoursList">
+            <li><span>Monday</span><span>Closed</span></li>
+            <li><span>Tuesday</span><span>5:00 pm &ndash; 10:00 pm</span></li>
+            <li><span>Wednesday</span><span>5:00 pm &ndash; 10:00 pm</span></li>
+            <li><span>Thursday</span><span>5:00 pm &ndash; 10:00 pm</span></li>
+            <li><span>Friday</span><span>5:00 pm &ndash; 12:00 am</span></li>
+            <li><span>Saturday</span><span>12:00 pm &ndash; 12:00 am</span></li>
+            <li><span>Sunday</span><span>12:00 pm &ndash; 9:00 pm</span></li>
+          </ul>
+
+          <a class="text-link" href="#reservation">Book a table instead <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="section section-cream" id="reservation" aria-labelledby="reservation-title">
+      <div class="container reservation-layout">
+        <div class="reservation-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Save a seat</p>
+          <h2 id="reservation-title">Your table is waiting</h2>
+          <p class="section-head-text">
+            Planning a date night, a birthday or just a good dinner? Tell us when
+            you&rsquo;re coming and we&rsquo;ll take care of the rest.
+          </p>
+
+          <div class="reservation-perks">
+            <div><span aria-hidden="true">✓</span><p>Instant confirmation by email</p></div>
+            <div><span aria-hidden="true">✓</span><p>Free cancellation up to 2 hours before</p></div>
+            <div><span aria-hidden="true">✓</span><p>Special occasions welcome</p></div>
+          </div>
+
+          <div class="reservation-quote">
+            <p>&ldquo;The kind of place you keep coming back to. Every single time.&rdquo;</p>
+            <span>&mdash; Alex M., regular guest</span>
+          </div>
+        </div>
+
+        <form class="reservation-form" id="reservationForm" novalidate>
+          <div class="form-head"><h3>Book a table</h3><p>For parties of 9 or more, please <a href="#contact">get in touch</a>.</p></div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="date" required />
+            </div>
+            <div class="field">
+              <label for="resTime">Time</label>
+              <select id="resTime" name="time" required>
+                <option value="" disabled selected>Select a time</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="resParty">Guests</label>
+              <select id="resParty" name="party" required>
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="resOccasion">Occasion <span class="optional">(optional)</span></label>
+              <select id="resOccasion" name="occasion">
+                <option value="">Just dinner</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Date night</option>
+                <option>Business dinner</option>
+                <option>Other celebration</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="resName">Your name</label>
+              <input type="text" id="resName" name="name" placeholder="Jane Doe" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="resEmail">Email address</label>
+              <input type="email" id="resEmail" name="email" placeholder="jane@example.com" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="resNotes">Anything we should know? <span class="optional">(optional)</span></label>
+            <textarea id="resNotes" name="notes" rows="3" placeholder="Allergies, seating preferences, a little note..."></textarea>
+          </div>
+
+          <p class="form-error" id="resError" role="alert" hidden></p>
+          <button type="submit" class="btn btn-accent btn-full">Confirm reservation <span aria-hidden="true">&rarr;</span></button>
+          <p class="form-fineprint">We&rsquo;ll send a confirmation email right away. No payment needed to book.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head split-head light-head">
+          <div>
+            <p class="eyebrow light"><span class="eyebrow-line"></span> Find us</p>
+            <h2 id="contact-title">Come say hello</h2>
+          </div>
+          <p class="section-head-text">Questions, feedback or a large group? Drop us a note — we read every message.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">⌖</span>
+              <div><h3>Visit us</h3><p>128 Marlow Street<br />Brooklyn, NY 11211</p><a href="https://www.google.com/maps/search/?api=1&query=128+Marlow+Street+Brooklyn+NY" target="_blank" rel="noopener">Get directions &rarr;</a></div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <div><h3>Give us a call</h3><p>(718) 555-0142</p><a href="tel:+17185550142">Call now &rarr;</a></div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <div><h3>Send an email</h3><p>hello@emberandsalt.com</p><a href="mailto:hello@emberandsalt.com">Write to us &rarr;</a></div>
+            </div>
+            <div class="contact-photo">
+              <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=85" alt="Restaurant interior with warm lighting and greenery" loading="lazy" />
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send us a message</h3>
+            <div class="form-row">
+              <div class="field"><label for="contactName">Your name</label><input type="text" id="contactName" name="name" placeholder="Jane Doe" autocomplete="name" required /></div>
+              <div class="field"><label for="contactEmail">Email address</label><input type="email" id="contactEmail" name="email" placeholder="jane@example.com" autocomplete="email" required /></div>
+            </div>
+            <div class="field"><label for="contactSubject">Subject</label><input type="text" id="contactSubject" name="subject" placeholder="What's on your mind?" required /></div>
+            <div class="field"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="6" placeholder="Tell us a little more..." required></textarea></div>
+            <p class="form-error" id="contactError" role="alert" hidden></p>
+            <button type="submit" class="btn btn-accent btn-full">Send message <span aria-hidden="true">&rarr;</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Ember and Salt home">
+            <span class="brand-mark" aria-hidden="true">E<span>&amp;</span>S</span>
+            <span class="brand-text">EMBER <span>&amp;</span> SALT</span>
+          </a>
+          <p>A neighborhood kitchen built around fire, flavour and the joy of eating together.</p>
+          <div class="socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Facebook">fb</a>
+            <a href="#" aria-label="TikTok">tt</a>
+            <a href="#" aria-label="Pinterest">pn</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#new-dishes">New dishes</a>
+          <a href="#menu">Menu</a>
+          <a href="#hours">Opening hours</a>
+          <a href="#reservation">Reservations</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>128 Marlow Street<br />Brooklyn, NY 11211</p>
+          <a href="tel:+17185550142">(718) 555-0142</a>
+          <a href="mailto:hello@emberandsalt.com">hello@emberandsalt.com</a>
+        </div>
+
+        <div class="footer-col footer-news">
+          <h4>Stay in the loop</h4>
+          <p>New menus, events and the occasional good story. No spam, ever.</p>
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label class="sr-only" for="newsletterEmail">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg" role="status" hidden></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Ember &amp; Salt. Made with fire and care.</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#top">Back to top ↑</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Close" data-close-modal>×</button>
+      <div class="modal-check" aria-hidden="true">✓</div>
+      <h2 id="modalTitle">You&rsquo;re all set!</h2>
+      <p id="modalText">Your table has been reserved. We&rsquo;ve sent the details to your email.</p>
+      <button type="button" class="btn btn-dark" data-close-modal>Lovely, thanks</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
