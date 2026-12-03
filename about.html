@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet Ember & Salt — a Brooklyn kitchen built around live fire, local ingredients and the people who gather at our table." />
+  <title>About Us — Ember &amp; Salt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Ember and Salt home">
+        <span class="brand-mark" aria-hidden="true">E<span>&amp;</span>S</span>
+        <span class="brand-text">EMBER <span>&amp;</span> SALT</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html#new-dishes">New Dishes</a>
+        <a href="index.html#menu">Menu</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
+        <a href="index.html#hours">Hours</a>
+        <a href="index.html#reservation">Reservation</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <a href="index.html#reservation" class="btn btn-dark nav-cta">Book a table</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="about-hero-media" role="img" aria-label="Warm, bustling restaurant dining room"></div>
+      <div class="about-hero-shade"></div>
+
+      <div class="container about-hero-inner">
+        <p class="eyebrow light"><span class="eyebrow-line"></span> Our story</p>
+        <h1 id="about-title">Built on fire.<br /><em>Made for people.</em></h1>
+        <p class="about-hero-sub">
+          A neighborhood kitchen in Brooklyn, serving seasonal food with a little
+          smoke, a lot of heart, and a seat for everyone.
+        </p>
+        <div class="hero-actions">
+          <a href="index.html#menu" class="btn btn-accent">Explore the menu <span aria-hidden="true">&rarr;</span></a>
+          <a href="#team" class="btn btn-ghost">Meet the team</a>
+        </div>
+      </div>
+
+      <div class="about-hero-stats">
+        <div class="container stats-inner">
+          <div class="stat"><strong>2016</strong><span>The year it began</span></div>
+          <div class="stat"><strong>100<span>mi</span></strong><span>Our sourcing radius</span></div>
+          <div class="stat"><strong>18</strong><span>Local growers &amp; makers</span></div>
+          <div class="stat"><strong>4.9</strong><span>Average guest rating</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="section section-cream" id="story" aria-labelledby="story-title">
+      <div class="container story-layout">
+        <div class="story-visual reveal">
+          <img class="story-main" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1100&q=85" alt="Chef working with fresh ingredients in a busy kitchen" loading="lazy" />
+          <img class="story-small" src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=600&q=85" alt="Fresh vegetables and ingredients on a wooden table" loading="lazy" />
+          <div class="story-badge"><span>Since</span><strong>2016</strong></div>
+        </div>
+
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> How it started</p>
+          <h2 id="story-title">One oven.<br />Twelve seats.<br />A very good idea.</h2>
+          <p>
+            Ember &amp; Salt began with a secondhand wood oven, a tiny room on Marlow
+            Street and a simple belief: good food doesn&rsquo;t need to shout. It just
+            needs fire, salt and ingredients worth respecting.
+          </p>
+          <p>
+            We opened our doors in 2016 with twelve seats and a menu written on a
+            chalkboard. Word travelled slowly, then all at once. Today the room is
+            bigger and the chalkboard has become a proper menu, but the idea is the
+            same. We cook over live fire, buy close to home, and treat dinner like it
+            should last a little longer than planned.
+          </p>
+          <blockquote>
+            &ldquo;We never wanted to build a restaurant. We wanted to build a room
+            people didn&rsquo;t want to leave.&rdquo;
+          </blockquote>
+          <div class="story-signature">
+            <div class="signature-mark" aria-hidden="true">M&amp;L</div>
+            <p><strong>Marco &amp; Lena</strong><span>Founders &amp; chefs</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="section section-warm" id="values" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head values-head">
+          <p class="eyebrow"><span class="eyebrow-line"></span> What we believe</p>
+          <h2 id="values-title">Three things we never cut corners on</h2>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card reveal">
+            <span class="value-number">01</span>
+            <span class="value-icon" aria-hidden="true">♨</span>
+            <h3>Fire first</h3>
+            <p>Almost everything passes through the wood oven or over the grill. It&rsquo;s slower, messier and exactly how we like it.</p>
+          </article>
+          <article class="value-card reveal">
+            <span class="value-number">02</span>
+            <span class="value-icon" aria-hidden="true">⌖</span>
+            <h3>Close to the source</h3>
+            <p>We work with eighteen growers, fishers and makers within a hundred miles. If we can&rsquo;t source it well, we don&rsquo;t serve it.</p>
+          </article>
+          <article class="value-card reveal">
+            <span class="value-number">03</span>
+            <span class="value-icon" aria-hidden="true">✦</span>
+            <h3>Everyone at the table</h3>
+            <p>Date nights, solo lunches, big families, first-timers. A good restaurant should feel like it belongs to the neighborhood.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section section-dark" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head split-head light-head">
+          <div>
+            <p class="eyebrow light"><span class="eyebrow-line"></span> The people</p>
+            <h2 id="team-title">The hands behind the fire</h2>
+          </div>
+          <p class="section-head-text">
+            A small team with strong opinions about salt, smoke and how long a
+            dinner should last. Come say hello at the pass.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Marco Rossi, co-founder and head chef" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Marco Rossi</h3>
+              <span>Co-founder &amp; Head Chef</span>
+              <p>Fire, flour and a very sharp knife.</p>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=85" alt="Lena Park, co-founder and wine director" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Lena Park</h3>
+              <span>Co-founder &amp; Wine Director</span>
+              <p>Finding the bottle that makes the table stay longer.</p>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85" alt="Theo Alvarez, sous chef" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h3>Theo Alvarez</h3>
+              <span>Sous Chef</span>
+              <p>The quiet reason everything lands on time.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <section class="section section-cream moments" aria-labelledby="moments-title">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> At the table</p>
+            <h2 id="moments-title">A few of our favourite moments</h2>
+          </div>
+          <p class="section-head-text">
+            The best parts of this job rarely happen in the kitchen. They happen
+            when a plate lands, a glass is raised and the room gets a little louder.
+          </p>
+        </div>
+
+        <div class="moments-grid">
+          <figure class="moment moment-tall">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Dining room set for evening service" loading="lazy" />
+            <figcaption>Friday night, just before service</figcaption>
+          </figure>
+          <figure class="moment">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=85" alt="Beautifully plated seasonal dish" loading="lazy" />
+            <figcaption>The first plate of the new menu</figcaption>
+          </figure>
+          <figure class="moment">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=85" alt="Friends sharing a meal around a table" loading="lazy" />
+            <figcaption>A table that stayed for three hours</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta" aria-labelledby="about-cta-title">
+      <div class="about-cta-media" role="img" aria-label="Warmly lit restaurant interior at night"></div>
+      <div class="about-cta-shade"></div>
+      <div class="container about-cta-inner">
+        <p class="eyebrow light"><span class="eyebrow-line"></span> Come join us</p>
+        <h2 id="about-cta-title">There&rsquo;s always room<br /><em>at our table.</em></h2>
+        <p>Book a table, ask us anything, or just come by for a glass at the bar.</p>
+        <div class="hero-actions">
+          <a href="index.html#reservation" class="btn btn-accent">Reserve a table <span aria-hidden="true">&rarr;</span></a>
+          <a href="index.html#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Ember and Salt home">
+            <span class="brand-mark" aria-hidden="true">E<span>&amp;</span>S</span>
+            <span class="brand-text">EMBER <span>&amp;</span> SALT</span>
+          </a>
+          <p>A neighborhood kitchen built around fire, flavour and the joy of eating together.</p>
+          <div class="socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Facebook">fb</a>
+            <a href="#" aria-label="TikTok">tt</a>
+            <a href="#" aria-label="Pinterest">pn</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html#new-dishes">New dishes</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="about.html">About us</a>
+          <a href="index.html#hours">Opening hours</a>
+          <a href="index.html#reservation">Reservations</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>128 Marlow Street<br />Brooklyn, NY 11211</p>
+          <a href="tel:+17185550142">(718) 555-0142</a>
+          <a href="mailto:hello@emberandsalt.com">hello@emberandsalt.com</a>
+        </div>
+
+        <div class="footer-col footer-news">
+          <h4>Stay in the loop</h4>
+          <p>New menus, events and the occasional good story. No spam, ever.</p>
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label class="sr-only" for="newsletterEmail">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg" role="status" hidden></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Ember &amp; Salt. Made with fire and care.</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#top" data-back-to-top>Back to top &uarr;</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="about.js"></script>
+</body>
+</html>
